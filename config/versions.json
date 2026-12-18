@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "checkIntervalHours": 24,
+  "stores": {
+    "ruStore": {
+      "latestVersionCode": 48,
+      "latestVersionName": "2026.2",
+      "recommendedVersionCode": 0,
+      "minimumVersionCode": 0,
+      "updateUrl": "https://www.rustore.ru/catalog/app/ru.inc_studio.coinsbook"
+    },
+    "googlePlay": {
+      "latestVersionCode": 0,
+      "latestVersionName": "",
+      "recommendedVersionCode": 0,
+      "minimumVersionCode": 0,
+      "updateUrl": "https://play.google.com/store/apps/details?id=ru.coinsbook"
+    }
+  }
+}
